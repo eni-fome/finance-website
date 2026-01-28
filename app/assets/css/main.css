@@ -1,0 +1,14 @@
+@import "tailwindcss";
+@import "@nuxt/ui";
+
+@theme static {
+  --font-plus-jakarta: "Plus Jakarta Sans", sans-serif;
+  --font-dm-sans: "DM Sans", sans-serif;
+
+  --color-navy-900: #1F2334;
+  --color-navy-800: #2A2F45;
+
+  --color-emerald-400: #44C486;
+  --color-emerald-500: #004D42;
+  --color-lime-300: #B2EDA1;
+}
